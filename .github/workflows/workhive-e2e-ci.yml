@@ -168,6 +168,8 @@ jobs:
 
       - name: Run 400 Appium Android E2E Tests on Emulator
         uses: reactivecircus/android-emulator-runner@v2
+        env:
+          ANDROID_APK_PATH: ${{ github.workspace }}/android-frontend/Workhive3/app/build/outputs/apk/debug/app-debug.apk
         with:
           api-level: 33
           target: google_apis
@@ -175,14 +177,7 @@ jobs:
           profile: pixel_6
           emulator-options: -no-snapshot-save -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim
           disable-animations: true
-          script: |
-            nohup appium --address 127.0.0.1 --port 4723 > /tmp/appium.log 2>&1 &
-            for i in $(seq 1 30); do
-              if curl -s http://127.0.0.1:4723/status | grep -q '"ready":true'; then break; fi
-              sleep 1
-            done
-            cd tests
-            ANDROID_APK_PATH="${{ github.workspace }}/android-frontend/Workhive3/app/build/outputs/apk/debug/app-debug.apk" npm run test:android
+          script: bash tests/android/run-ci-appium.sh
 
       - name: Upload Android Appium Reports
         if: always()
