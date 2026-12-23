@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+
+    <color name="cream_background">#FFFDE7</color>
+    <color name="cream_accent">#FFF9C4</color>
+
+    <color name="hive_yellow">#FFC107</color>
+    <color name="hive_yellow_dark">#FFA000</color>
+
+    <color name="nav_bar_bg">#FFFFFF</color>
+    <color name="status_green">#4CAF50</color>
+
+    <!-- Standard Material Colors mapped to Hive Theme to prevent linking errors -->
+    <color name="colorPrimary">@color/hive_yellow</color>
+    <color name="colorPrimaryDark">@color/hive_yellow_dark</color>
+    <color name="colorAccent">@color/cream_accent</color>
+
+    <!-- Missing Colors from Error Log -->
+    <color name="button_grey_bg">#E0E0E0</color>
+    <color name="card_bg">#FFFFFF</color>
+    <color name="chip_selected_bg">@color/hive_yellow</color>
+    <color name="chip_unselected_bg">#EEEEEE</color>
+    <color name="stat_active_bg">#FFF9C4</color>
+    <color name="stat_completed_bg">#C8E6C9</color>
+    <color name="stat_revenue_bg">#F8BBD0</color>
+    <color name="stat_team_bg">#BBDEFB</color>
+    <color name="status_active_bg">#C8E6C9</color>
+    <color name="status_atrisk_bg">#FFCC80</color>
+    <color name="status_ontrack_bg">#C8E6C9</color>
+    <color name="urgent_bg">#F44336</color>
+    <color name="status_red">#F44336</color>
+    <color name="urgent_text">@color/white</color>
+    <color name="chip_selected_text">#FFFFFF</color>
+    <color name="chip_unselected_text">@color/text_primary</color>
+    
+    <!-- Navigation Colors -->
+    <color name="nav_icon_selected">@color/hive_yellow</color>
+    <color name="nav_icon_unselected">@color/text_secondary</color>
+
+    <!-- Status Text Colors (Darker) -->
+    <color name="status_active_text">@color/text_primary</color>
+    <color name="status_ontrack_text">@color/text_primary</color>
+    <color name="status_atrisk_text">@color/text_primary</color>
+
+</resources>

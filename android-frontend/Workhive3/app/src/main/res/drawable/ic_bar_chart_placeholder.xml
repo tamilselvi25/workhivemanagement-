@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="150dp"
+    android:viewportWidth="200"
+    android:viewportHeight="150">
+
+    <!-- Placeholder for a bar chart -->
+    <path
+        android:fillColor="#E0E0E0"
+        android:pathData="M10,130 L190,130 L190,128 L10,128 Z" />
+    <path
+        android:fillColor="#E0E0E0"
+        android:pathData="M20,10 L20,130 L18,130 L18,10 Z" />
+
+    <!-- Sample Bars -->
+    <path
+        android:fillColor="#FFC107"
+        android:pathData="M30,80 L50,80 L50,130 L30,130 Z" />
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M55,100 L75,100 L75,130 L55,130 Z" />
+    <path
+        android:fillColor="#FFC107"
+        android:pathData="M80,70 L100,70 L100,130 L80,130 Z" />
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M105,90 L125,90 L125,130 L105,130 Z" />
+
+</vector>

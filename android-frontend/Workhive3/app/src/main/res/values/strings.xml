@@ -1,0 +1,167 @@
+<resources>
+    <string name="app_name">Workhive</string>
+    <string name="workhive_title">WorkHive</string>
+    <string name="workhive_subtitle">Professional Work Management Solution</string>
+    <string name="get_started">Get Started</string>
+    
+    <!-- Login Page -->
+    <string name="welcome_title">Welcome to WorkHive</string>
+    <string name="welcome_subtitle">Select your role to continue</string>
+    <string name="role_selection_label">Role Selection</string>
+    <string name="role_placeholder">Select Role to Continue</string>
+    <string name="email_hint">Email address</string>
+    <string name="password_hint">Password</string>
+    <string name="login_button">Login</string>
+    <string name="or_divider">or</string>
+    <string name="signup_button">Sign Up</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="terms_text">By continuing, you agree to our Terms of Service and Privacy Policy</string>
+    
+    <!-- Dashboard -->
+    <string name="dashboard_title">Dashboard</string>
+    <string name="welcome_user">Welcome back, Alex</string>
+    
+    <string name="label_active_projects">Active Projects</string>
+    <string name="label_team_performance">Team Performance</string>
+    <string name="label_pending_approvals">Pending Approvals</string>
+    <string name="label_budget_utilization">Budget Utilization</string>
+    
+    <string name="section_approval_requests">Approval Requests</string>
+    
+    <string name="btn_approve">Approve</string>
+    <string name="btn_reject">Reject</string>
+    <string name="tag_urgent">Urgent</string>
+    
+    <!-- Nav -->
+    <string name="nav_home">Home</string>
+    <string name="nav_projects">Projects</string>
+    <string name="nav_team">Team</string>
+    <string name="nav_reports">Reports</string>
+    <string name="nav_more">More</string>
+    
+    <!-- Projects Page -->
+    <string name="projects_title">Projects</string>
+    
+    <string name="tab_all">All Projects</string>
+    <string name="tab_active">Active</string>
+    <string name="tab_completed">Completed</string>
+    <string name="tab_on_hold">On Hold</string>
+    
+    <string name="status_active">Active</string>
+    <string name="status_ontrack">On Track</string>
+    <string name="status_atrisk">At Risk</string>
+    
+    <string name="section_client_projects">Client Projects</string>
+    
+    <string name="stat_label_active">Active Projects</string>
+    <string name="stat_label_completed">Completed</string>
+    <string name="stat_label_revenue">Total Revenue</string>
+    <string name="stat_label_team">Team Size</string>
+    
+    <!-- Reports Page -->
+    <string name="reports_title">Reports &amp; Analytics</string>
+    <string name="chart_budget_title">Budget Utilization</string>
+    <string name="chart_status_title">Project Status</string>
+    <string name="recent_docs_title">Recent Documents</string>
+    
+    <!-- More/Profile Page -->
+    <string name="profile_title">Profile &amp; Settings</string>
+    <string name="user_name">James Anderson</string>
+    <string name="user_role">Director</string>
+    
+    <string name="section_notifications">Notifications</string>
+    <string name="label_project_updates">Project Updates</string>
+    <string name="label_casting_calls">Casting Calls</string>
+    <string name="label_collab_requests">Collaboration Requests</string>
+    
+    <string name="section_privacy">Privacy</string>
+    <string name="label_profile_visibility">Profile Visibility</string>
+    <string name="val_public">Public</string>
+    <string name="label_contact_info">Contact Information</string>
+    <string name="val_connections_only">Connections Only</string>
+    <string name="label_portfolio_access">Portfolio Access</string>
+    
+    <string name="btn_delete_account">Delete Account</string>
+    <string name="btn_logout">Logout</string>
+    
+    <!-- Edit Profile -->
+    <string name="edit_profile_title">Edit Profile</string>
+    <string name="profile_photo_label">Profile Photo</string>
+    <string name="label_full_name">Full Name</string>
+    <string name="hint_full_name">Robert Downey JR</string>
+    <string name="label_designation">Designation</string>
+    <string name="hint_designation">Android Developer</string>
+    <string name="label_dob">Date of Birth</string>
+    <string name="hint_dob">Enter Date of Birth</string>
+    <string name="label_tag_code">Tag Code</string>
+    <string name="hint_tag_code">Tag Code</string>
+    <string name="label_phone">Phone Number</string>
+    <string name="hint_phone">9876543210</string>
+    <string name="label_email">Email Address</string>
+    <string name="hint_email">ironman@gmail.com</string>
+    <string name="label_password">Password</string>
+    <string name="hint_password">welcome</string>
+    <string name="label_confirm_password">Confirm Password</string>
+    <string name="btn_update">Update</string>
+
+    <!-- Notifications Page -->
+    <string name="notifications_title">Notifications</string>
+    <string name="sample_notif_title">Sample Notification</string>
+    <string name="sample_notif_text">This is Just a Sample Notification to check this feature looks good in Screen or Not</string>
+    <string name="sample_notif_date">12th Jan 2025 12:00pm</string>
+
+    <!-- Add Client Project Page -->
+    <string name="add_client_project_title">Add Client Project</string>
+    <string name="label_title">Title</string>
+    <string name="hint_project_title">Enter Project Title</string>
+    <string name="label_description">Description</string>
+    <string name="hint_project_description">Enter Project Description</string>
+    <string name="label_deadline">Deadline</string>
+    <string name="hint_date">Enter Date</string>
+    <string name="label_review_on">Review On</string>
+    <string name="label_budget">Budget</string>
+    <string name="hint_budget">Enter budget</string>
+    <string name="label_upload_files">Upload Files</string>
+    <string name="text_upload_files">Click here to Upload Files</string>
+    <string name="btn_assign_project">Assign Project</string>
+
+    <!-- Create Team Page -->
+    <string name="create_team_title">Create Team</string>
+    <string name="label_team_name">Team Name</string>
+    <string name="hint_team_name">Enter Team Name</string>
+    <string name="label_team_code">Team Code</string>
+    <string name="hint_team_code">Team Code</string>
+    <string name="label_add_managers">Add Managers</string>
+    <string name="label_max_2">(Max 2)</string>
+    <string name="label_add_members">Add Members</string>
+    <string name="label_max_6">(Max 6)</string>
+    <string name="label_add_team_lead">Add\nTeam Lead</string>
+    <string name="label_add_tech_assistant">Add\nTechnical Assistant</string>
+    <string name="btn_create_team">Create Team</string>
+
+    <!-- Assign Project Page -->
+    <string name="assign_project_title">Assign Project to</string>
+
+    <!-- Employee Profile Page -->
+    <string name="employee_profile_title">Employee Profile</string>
+    <string name="label_employee_performance">Employee Performance</string>
+
+    <!-- Send Notification Page -->
+    <string name="send_notification_title">Send Notification</string>
+    <string name="btn_send_notification">Send Notification</string>
+
+    <!-- Manager Dashboard -->
+    <string name="label_active_jobs">Active Jobs</string>
+    <string name="label_assigned_workers">Assigned Workers</string>
+    <string name="label_pending_tasks">Pending Tasks</string>
+    <string name="label_due_today">Due Today</string>
+    <string name="label_quick_actions">Quick Actions</string>
+    <string name="action_assign">Assign</string>
+    <string name="action_upload">Upload</string>
+    <string name="action_notify">Notify</string>
+    <string name="label_quick_stats">Quick Stats</string>
+    <string name="stat_active_tasks">Active Tasks</string>
+    <string name="stat_team_members">Team Members</string>
+    <string name="stat_benched_workers">Benched Workers</string>
+    <string name="stat_unassigned_teams">Unassigned Teams</string>
+</resources>

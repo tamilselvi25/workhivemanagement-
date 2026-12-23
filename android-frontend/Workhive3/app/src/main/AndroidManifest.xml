@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Workhive"
+        android:usesCleartextTraffic="true">
+        <activity
+            android:name=".AdminUploadFilesActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ManagerSendRequestActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ManagerTeamsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".CreateTeamActivity"
+            android:exported="false" />
+        <activity
+            android:name=".AddClientProjectActivity"
+            android:exported="false" />
+        <activity
+            android:name=".EmployeeProfileActivity"
+            android:exported="false" />
+        <activity
+            android:name=".AdminMoreActivity"
+            android:exported="false" />
+        <activity
+            android:name=".AdminEditEmployeeAccountActivity"
+            android:exported="false" />
+        <activity
+            android:name=".AdminEditEmployeeActivity"
+            android:exported="false" />
+        <activity
+            android:name=".AdminCreateAccountActivity"
+            android:exported="false" />
+        <activity
+            android:name=".HrEditProfileActivity"
+            android:exported="false" />
+        <activity
+            android:name=".HrProfileSettingsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".HrCreateEmployeeActivity"
+            android:exported="false" />
+        <activity
+            android:name=".HrAttendanceActivity"
+            android:exported="false" />
+        <activity
+            android:name=".HrLeaveManagementActivity"
+            android:exported="false" />
+        <activity
+            android:name=".HrEmployeeDetailsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".HrDashboardActivity"
+            android:exported="false" />
+        <activity
+            android:name=".AdminUserManagementActivity"
+            android:exported="false" />
+        <activity
+            android:name=".AdminLeaveRequestActivity"
+            android:exported="false" />
+        <activity
+            android:name=".AdminDashboardActivity"
+            android:exported="false" />
+        <activity
+            android:name=".EmployeeLeaveRequestActivity"
+            android:exported="false" />
+        <activity
+            android:name=".EmployeeUploadFilesActivity"
+            android:exported="false" />
+        <activity
+            android:name=".AddReminderActivity"
+            android:exported="false" />
+        <activity
+            android:name=".UpdateTaskActivity"
+            android:exported="false" />
+        <activity
+            android:name=".AddSupportRequestActivity"
+            android:exported="false" />
+        <activity
+            android:name=".EmployeeNotificationsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".EmployeeEditProfileActivity"
+            android:exported="false" />
+        <activity
+            android:name=".EmployeeMoreActivity"
+            android:exported="false" />
+        <activity
+            android:name=".EmployeeUploadWorkActivity"
+            android:exported="false" />
+        <activity
+            android:name=".EmployeeScheduleActivity"
+            android:exported="false" />
+        <activity
+            android:name=".EmployeeMyTasksActivity"
+            android:exported="false" />
+        <activity
+            android:name=".EmployeeDashboardActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ManagerAssignTaskActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ManagerAddTaskActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ManagerPendingTasksActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ManagerUploadFilesActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ManagerMoreActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ManagerTeamActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ManagerReportsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ManagerProjectsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ManagerDashboardActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ManagerNotificationsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ManagerEditProfileActivity"
+            android:exported="false" />
+        <activity
+            android:name=".SendNotificationActivity"
+            android:exported="false" />
+        <activity
+            android:name=".AssignProjectActivity"
+            android:exported="false" />
+        <activity
+            android:name=".TeamDetailsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".TeamsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ProjectDetailsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".NotificationsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".EditProfileActivity"
+            android:exported="false" />
+        <activity
+            android:name=".MoreActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ReportsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".TeamActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ActiveProjectsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ProjectsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".DashboardActivity"
+            android:exported="false" />
+        <activity
+            android:name=".LoginActivity"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>
