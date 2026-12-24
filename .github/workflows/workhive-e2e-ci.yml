@@ -186,3 +186,62 @@ jobs:
           name: android-appium-400-reports
           path: tests/reports/android-appium/
           retention-days: 30
+
+  consolidate:
+    name: Consolidate Master Report & Excel
+    needs: [web-e2e-security-load, android-e2e-appium]
+    if: always()
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Download Web Selenium Reports
+        uses: actions/download-artifact@v4
+        with:
+          name: web-selenium-400-reports
+          path: tests/reports/web-selenium
+        continue-on-error: true
+
+      - name: Download Android Appium Reports
+        uses: actions/download-artifact@v4
+        with:
+          name: android-appium-400-reports
+          path: tests/reports/android-appium
+        continue-on-error: true
+
+      - name: Download Security Reports
+        uses: actions/download-artifact@v4
+        with:
+          name: security-vulnerability-reports
+          path: tests/reports/security
+        continue-on-error: true
+
+      - name: Download Load Test Reports
+        uses: actions/download-artifact@v4
+        with:
+          name: load-test-reports
+          path: tests/reports/load
+        continue-on-error: true
+
+      - name: Set up Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Install report generator dependencies
+        working-directory: tests
+        run: npm ci
+
+      - name: Generate Master Excel & Workflow Summary Report
+        working-directory: tests
+        run: node scripts/generate-master-report.js
+
+      - name: Upload Master Excel Report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: master-test-report-excel
+          path: tests/reports/master/
+          retention-days: 30

@@ -8,10 +8,12 @@
     "test:android": "mocha \"android/**/*.spec.js\" --timeout 60000 --reporter mochawesome --reporter-options reportDir=reports/android-appium,reportFilename=report,json=true,html=true,quiet=true",
     "test:security": "node security/run-security-tests.js",
     "test:load": "node load/run-load-tests.js",
-    "test:all": "npm run test:security && npm run test:load && npm run test:web"
+    "report:excel": "node scripts/generate-master-report.js",
+    "test:all": "npm run test:security && npm run test:load && npm run test:web && npm run report:excel"
   },
   "dependencies": {
     "autocannon": "^8.0.0",
+    "exceljs": "^4.4.0",
     "mocha": "^11.1.0",
     "mochawesome": "^7.1.3",
     "selenium-webdriver": "^4.31.0",

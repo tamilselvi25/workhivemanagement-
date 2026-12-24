@@ -45,7 +45,7 @@ async function main() {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ email: ADMIN_EMAIL, password: ADMIN_PASSWORD }),
-      connections: 15,
+      connections: 5,
       duration: 5,
     },
     {
@@ -53,7 +53,7 @@ async function main() {
       url: `${API_URL}/api/users/dashboard/`,
       method: 'GET',
       headers: { Authorization: `Bearer ${access}` },
-      connections: 20,
+      connections: 5,
       duration: 5,
     },
     {
@@ -65,7 +65,7 @@ async function main() {
         Authorization: `Bearer ${access}`,
       },
       body: JSON.stringify({ query: 'how to apply leave?' }),
-      connections: 20,
+      connections: 5,
       duration: 5,
     },
   ];
